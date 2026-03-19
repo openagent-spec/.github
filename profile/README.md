@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://openagent.vercel.app/logo.png" width="128" alt="OpenAgent" />
+  <img src="https://openagent.wencai.app/logo.png" width="128" alt="OpenAgent" />
 </p>
 
 <h3 align="center">OpenAgent</h3>
@@ -27,7 +27,7 @@
 | **[registry](https://github.com/openagent-spec/registry)** | Official agent directory (Homebrew-style) |
 | **[sdk-go](https://github.com/openagent-spec/sdk-go)** | Go SDK — parse, validate, sanitize |
 | **[sdk-js](https://github.com/openagent-spec/sdk-js)** | JS/TS SDK — parse, validate, sanitize |
-| **[website](https://github.com/openagent-spec/website)** | Landing page ([openagent.vercel.app](https://openagent.vercel.app)) |
+| **[website](https://github.com/openagent-spec/website)** | Landing page ([openagent.wencai.app](https://openagent.wencai.app)) |
 
 ### ⚡ Quick Start
 
@@ -52,6 +52,6 @@ Agents grow through sanitized experience packs:
 
 ### 🔗 Links
 
-- 🌐 [Website](https://openagent.vercel.app)
+- 🌐 [Website](https://openagent.wencai.app)
 - 📖 [Full Spec](https://github.com/openagent-spec/spec/blob/main/SPEC.md)
 - 📐 [JSON Schema](https://github.com/openagent-spec/spec/blob/main/schema/agent.schema.json)
